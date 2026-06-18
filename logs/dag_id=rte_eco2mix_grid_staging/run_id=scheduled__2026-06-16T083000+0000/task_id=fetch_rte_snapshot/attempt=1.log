@@ -1,0 +1,56 @@
+[2026-06-16T09:00:08.285+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-16T09:00:08.327+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: rte_eco2mix_grid_staging.fetch_rte_snapshot scheduled__2026-06-16T08:30:00+00:00 [queued]>
+[2026-06-16T09:00:08.335+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: rte_eco2mix_grid_staging.fetch_rte_snapshot scheduled__2026-06-16T08:30:00+00:00 [queued]>
+[2026-06-16T09:00:08.336+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-16T09:00:08.349+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): fetch_rte_snapshot> on 2026-06-16 08:30:00+00:00
+[2026-06-16T09:00:08.359+0000] {standard_task_runner.py:64} INFO - Started process 179 to run task
+[2026-06-16T09:00:08.367+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'rte_eco2mix_grid_staging', 'fetch_rte_snapshot', 'scheduled__2026-06-16T08:30:00+00:00', '--job-id', '215', '--raw', '--subdir', 'DAGS_FOLDER/rte_eco2mix_pipeline_dag.py', '--cfg-path', '/tmp/tmp1dys8_1y']
+[2026-06-16T09:00:08.371+0000] {standard_task_runner.py:91} INFO - Job 215: Subtask fetch_rte_snapshot
+[2026-06-16T09:00:08.726+0000] {task_command.py:426} INFO - Running <TaskInstance: rte_eco2mix_grid_staging.fetch_rte_snapshot scheduled__2026-06-16T08:30:00+00:00 [running]> on host df0439cc7401
+[2026-06-16T09:00:08.832+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='rte_eco2mix_grid_staging' AIRFLOW_CTX_TASK_ID='fetch_rte_snapshot' AIRFLOW_CTX_EXECUTION_DATE='2026-06-16T08:30:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-16T08:30:00+00:00'
+[2026-06-16T09:00:08.832+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-16T09:00:09.297+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-16T09:00:09.297+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/requests/models.py", line 974, in json
+    return complexjson.loads(self.text, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/json/__init__.py", line 346, in loads
+    return _default_decoder.decode(s)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/json/decoder.py", line 337, in decode
+    obj, end = self.raw_decode(s, idx=_w(s, 0).end())
+               ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/usr/local/lib/python3.11/json/decoder.py", line 355, in raw_decode
+    raise JSONDecodeError("Expecting value", s, err.value) from None
+json.decoder.JSONDecodeError: Expecting value: line 55 column 3 (char 56)
+
+During handling of the above exception, another exception occurred:
+
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/rte_eco2mix_pipeline_dag.py", line 36, in fetch_rte_snapshot
+    payload = response.json()
+              ^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/requests/models.py", line 978, in json
+    raise RequestsJSONDecodeError(e.msg, e.doc, e.pos)
+requests.exceptions.JSONDecodeError: Expecting value: line 55 column 3 (char 56)
+[2026-06-16T09:00:09.322+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=rte_eco2mix_grid_staging, task_id=fetch_rte_snapshot, run_id=scheduled__2026-06-16T08:30:00+00:00, execution_date=20260616T083000, start_date=20260616T090008, end_date=20260616T090009
+[2026-06-16T09:00:09.343+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 215 for task fetch_rte_snapshot (Expecting value: line 55 column 3 (char 56); 179)
+[2026-06-16T09:00:09.382+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-06-16T09:00:09.574+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-16T09:00:09.576+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

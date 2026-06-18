@@ -1,0 +1,285 @@
+Final Project
+
+ETL & Pipeline Orchestration | ESILV MSc A4
+
+Final Project
+ETL & Pipeline Orchestration | ESILV MSc A4 | MACSIN4A2125
+
+ETL & Pipeline Orchestration | ESILV MSc A4 | MACSIN4A2125
+Professor: Murali Krishna MOPIDEVI
+Course: ETL & Pipeline Orchestration (24h - 3 ECTS)
+Institution: ESILV Paris - MSc Advanced Computer Science, Year 4
+Evaluation: Final Project (60% of course grade) + Attendance and Participation (40%)
+Work Session: 16th June 2026 | Final Presentation: 18th June 2026
+
+Overview
+The final project accounts for 60% of your course grade, with the remaining 40% based on attendance and
+participation. It gives you the opportunity to design and build a complete, end-to-end data pipeline that
+combines everything covered across the classes: ingestion, transformation, orchestration, streaming, and
+visualisation.
+You have from now until 16th June 2026 to complete your project - nearly 3 weeks time + 16th June in class
+work on your project. Every student works individually. No group projects are allowed.
+Register your idea early. Open the Excel sheet in Teams ( project_work.xls ) and fill in your project
+idea as soon as possible. Selection is first-come, first-served - no two students may use the same idea or
+dataset.
+
+Author: Murali Krishna MOPIDEVI
+
+Page 1 of 6
+
+Final Project
+
+ETL & Pipeline Orchestration | ESILV MSc A4
+
+Timeline and Key Dates
+Date
+
+Milestone
+
+16th June 2026
+
+In-class work session - bring your working project
+
+18th June 2026
+
+Final presentations (5 to 7 minutes each, in person)
+
+18th June 2026
+
+Submit code and documentation via Teams personal message
+
+Technical Requirements
+Your project must implement a complete data pipeline that includes all of the following:
+
+1. ETL Component (Batch)
+Ingest raw data from a source (API, file, database, or web scrape)
+Apply transformations: cleaning, enrichment, type casting, deduplication
+Load into a target store (PostgreSQL, DuckDB, MinIO, or similar)
+Pipeline must be idempotent (safe to re-run without duplicating data)
+
+2. ELT Component (SQL Transformations)
+Raw data loaded into a staging layer first
+SQL-based transformations applied on top (views, aggregations, or dbt models)
+At least one analytical or reporting table produced from the raw layer
+
+3. Streaming Component
+At least one real-time or near-real-time data feed via Kafka
+Consumer reads and processes the stream (Flink, Spark, or plain Python consumer)
+Results written to a sink (database table or dashboard)
+
+4. Orchestration
+Pipeline steps coordinated using Apache Airflow (or Prefect/Dagster)
+DAG includes scheduling, retries, and task dependencies
+
+Author: Murali Krishna MOPIDEVI
+
+Page 2 of 6
+
+Final Project
+
+ETL & Pipeline Orchestration | ESILV MSc A4
+
+5. Real-Time Dashboard
+A live dashboard built with Streamlit, Grafana, or similar
+Shows at least 5 meaningful visualisations refreshed from your pipeline output
+
+Project Deliverables
+What to build
+[ ] Project idea registered in project_work.xls on Teams
+[ ] Architecture diagram showing data flow end-to-end
+[ ] Working ETL pipeline (batch)
+[ ] Working ELT layer (SQL transformations)
+[ ] Kafka streaming component
+[ ] Orchestration DAG or workflow
+[ ] Real-time dashboard
+
+What to submit (after your presentation, via Teams personal message)
+[ ] Complete project code (GitHub link or zip)
+[ ] README.md explaining what the project does
+[ ] SETUP.md or equivalent explaining how to run the project locally
+[ ] Architecture diagram (image or draw.io file)
+[ ] PowerPoint or PDF slide deck (recommended to support your presentation)
+
+Presentation Requirements
+Each student has 5 to 7 minutes to present. You must cover:
+1
+
+Use case - what problem does your pipeline solve? what data are you working with?
+
+2
+
+Architecture - walk through your architecture diagram
+
+3
+
+Live demo - run your code and show data flowing through the pipeline
+
+4
+
+Dashboard - show the live dashboard with real or simulated data
+
+Author: Murali Krishna MOPIDEVI
+
+Page 3 of 6
+
+Final Project
+
+5
+
+ETL & Pipeline Orchestration | ESILV MSc A4
+
+Data flow - explain each step from source to visualisation
+Prepare your demo environment before the presentation day. Bring your laptop with everything
+running. There will be no time to fix setup issues during the session.
+
+Data Sources
+You are free to use any of the following:
+Public REST APIs (weather, finance, transport, social, sports, etc.)
+Web scraping (BeautifulSoup, Scrapy, Playwright)
+Public datasets downloaded and replayed via a Kafka producer
+Simulated/synthetic data generated with Faker or custom scripts
+
+Tools and Infrastructure
+You may run your project on:
+Option
+
+Details
+
+Your own machine
+
+Windows, Mac, or Linux with Docker Desktop
+
+AWS EC2
+
+Free-tier t3.micro or your course instance
+
+Other cloud
+
+GCP, Azure, DigitalOcean (your own account and cost)
+
+Core tools covered in this course that you should use:
+
+Author: Murali Krishna MOPIDEVI
+
+Page 4 of 6
+
+Final Project
+
+ETL & Pipeline Orchestration | ESILV MSc A4
+
+Layer
+
+Recommended Tools
+
+Ingestion
+
+Python (requests, httpx), Kafka producer
+
+Storage
+
+PostgreSQL, DuckDB, MinIO (S3-compatible)
+
+Transformation
+
+pandas, dbt, SQL
+
+Streaming
+
+Apache Kafka, Flink, PySpark
+
+Orchestration
+
+Apache Airflow
+
+Visualisation
+
+Streamlit, Plotly
+
+Infrastructure
+
+Docker Compose, AWS EC2
+
+You are not restricted to these tools - if you use something different, be ready to justify your choice.
+
+Evaluation Criteria
+Your grade is split as follows:
+Component
+
+Weight
+
+What is assessed
+
+Final Project
+
+60%
+
+See breakdown below
+
+Attendance and Participation
+
+40%
+
+Present on both 16th and 18th June; active engagement in class
+
+Within the project score (60%), marks are distributed across:
+Criterion
+
+Weight
+
+What is assessed
+
+Technical
+
+40%
+
+Pipeline works end-to-end, code is clean and idempotent, all required
+
+implementation
+Use case and
+
+components present
+25%
+
+Problem is relevant, dataset is original, pipeline delivers real value
+
+Technologies used
+
+20%
+
+Appropriate stack choices, correct use of tools, integration complexity
+
+Presentation quality
+
+15%
+
+Clarity, structure, live demo, ability to answer questions
+
+creativity
+
+Author: Murali Krishna MOPIDEVI
+
+Page 5 of 6
+
+Final Project
+
+ETL & Pipeline Orchestration | ESILV MSc A4
+
+Important Notes
+Attendance on both 16th and 18th June 2026 is mandatory.
+I will personally mark attendance on both days.
+Every student must present their project in person.
+Online submissions or remote presentations will not be accepted.
+Projects submitted after 18th June 2026 will not be considered.
+Academic integrity: all code must be your own work. You may use libraries and reference documentation,
+but the pipeline design and implementation must be original.
+
+Thank you. Good luck with your projects - I look forward to seeing what you build.
+Murali Krishna MOPIDEVI
+Professor, ETL & Pipeline Orchestration
+ESILV Paris
+
+Author: Murali Krishna MOPIDEVI
+
+Page 6 of 6
+
+

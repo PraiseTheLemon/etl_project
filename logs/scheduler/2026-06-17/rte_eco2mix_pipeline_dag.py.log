@@ -1,0 +1,41 @@
+[2026-06-17T08:53:39.196+0000] {processor.py:161} INFO - Started process (PID=171) to work on /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:53:39.204+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/rte_eco2mix_pipeline_dag.py for tasks to queue
+[2026-06-17T08:53:39.210+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:53:39.209+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:53:39.375+0000] {processor.py:840} INFO - DAG(s) 'rte_eco2mix_grid_staging' retrieved from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:53:39.452+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:53:39.451+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-06-17T08:53:39.548+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/rte_eco2mix_pipeline_dag.py took 0.387 seconds
+[2026-06-17T08:54:09.801+0000] {processor.py:161} INFO - Started process (PID=186) to work on /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:54:09.803+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/rte_eco2mix_pipeline_dag.py for tasks to queue
+[2026-06-17T08:54:09.806+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:54:09.805+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:54:09.894+0000] {processor.py:840} INFO - DAG(s) 'rte_eco2mix_grid_staging' retrieved from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:54:10.236+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:54:10.236+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-06-17T08:54:10.255+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:54:10.255+0000] {dag.py:3947} INFO - Setting next_dagrun for rte_eco2mix_grid_staging to 2026-06-17 08:45:00+00:00, run_after=2026-06-17 09:00:00+00:00
+[2026-06-17T08:54:10.274+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/rte_eco2mix_pipeline_dag.py took 0.488 seconds
+[2026-06-17T08:54:40.462+0000] {processor.py:161} INFO - Started process (PID=191) to work on /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:54:40.463+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/rte_eco2mix_pipeline_dag.py for tasks to queue
+[2026-06-17T08:54:40.466+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:54:40.465+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:54:40.531+0000] {processor.py:840} INFO - DAG(s) 'rte_eco2mix_grid_staging' retrieved from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:54:40.740+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:54:40.740+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-06-17T08:54:40.763+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:54:40.763+0000] {dag.py:3947} INFO - Setting next_dagrun for rte_eco2mix_grid_staging to 2026-06-17 08:45:00+00:00, run_after=2026-06-17 09:00:00+00:00
+[2026-06-17T08:54:40.780+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/rte_eco2mix_pipeline_dag.py took 0.325 seconds
+[2026-06-17T08:55:10.958+0000] {processor.py:161} INFO - Started process (PID=196) to work on /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:55:10.959+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/rte_eco2mix_pipeline_dag.py for tasks to queue
+[2026-06-17T08:55:10.961+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:55:10.961+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:55:11.167+0000] {processor.py:840} INFO - DAG(s) 'rte_eco2mix_grid_staging' retrieved from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:55:11.199+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:55:11.199+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-06-17T08:55:11.222+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:55:11.222+0000] {dag.py:3947} INFO - Setting next_dagrun for rte_eco2mix_grid_staging to 2026-06-17 08:45:00+00:00, run_after=2026-06-17 09:00:00+00:00
+[2026-06-17T08:55:11.239+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/rte_eco2mix_pipeline_dag.py took 0.287 seconds
+[2026-06-17T08:55:41.415+0000] {processor.py:161} INFO - Started process (PID=201) to work on /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:55:41.420+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/rte_eco2mix_pipeline_dag.py for tasks to queue
+[2026-06-17T08:55:41.429+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:55:41.429+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:55:41.682+0000] {processor.py:840} INFO - DAG(s) 'rte_eco2mix_grid_staging' retrieved from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:55:41.727+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:55:41.726+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-06-17T08:55:41.773+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:55:41.772+0000] {dag.py:3947} INFO - Setting next_dagrun for rte_eco2mix_grid_staging to 2026-06-17 08:45:00+00:00, run_after=2026-06-17 09:00:00+00:00
+[2026-06-17T08:55:41.809+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/rte_eco2mix_pipeline_dag.py took 0.402 seconds
+[2026-06-17T08:56:11.993+0000] {processor.py:161} INFO - Started process (PID=206) to work on /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:56:11.994+0000] {processor.py:830} INFO - Processing file /opt/airflow/dags/rte_eco2mix_pipeline_dag.py for tasks to queue
+[2026-06-17T08:56:11.996+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:56:11.996+0000] {dagbag.py:545} INFO - Filling up the DagBag from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:56:12.203+0000] {processor.py:840} INFO - DAG(s) 'rte_eco2mix_grid_staging' retrieved from /opt/airflow/dags/rte_eco2mix_pipeline_dag.py
+[2026-06-17T08:56:12.234+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:56:12.234+0000] {dag.py:3089} INFO - Sync 1 DAGs
+[2026-06-17T08:56:12.258+0000] {logging_mixin.py:188} INFO - [2026-06-17T08:56:12.258+0000] {dag.py:3947} INFO - Setting next_dagrun for rte_eco2mix_grid_staging to 2026-06-17 08:45:00+00:00, run_after=2026-06-17 09:00:00+00:00
+[2026-06-17T08:56:12.277+0000] {processor.py:183} INFO - Processing /opt/airflow/dags/rte_eco2mix_pipeline_dag.py took 0.289 seconds

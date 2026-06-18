@@ -1,0 +1,8 @@
+apache-airflow==2.9.3
+apache-airflow-providers-postgres==5.11.3
+pandas==2.2.2
+requests==2.32.3
+psycopg2-binary==2.9.9
+kafka-python==2.0.2
+SQLAlchemy==1.4.54
+python-dotenv==1.0.1

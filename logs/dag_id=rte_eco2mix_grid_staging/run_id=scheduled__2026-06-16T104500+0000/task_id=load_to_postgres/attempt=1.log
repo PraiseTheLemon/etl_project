@@ -1,0 +1,17 @@
+[2026-06-16T11:00:03.337+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-16T11:00:03.373+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: rte_eco2mix_grid_staging.load_to_postgres scheduled__2026-06-16T10:45:00+00:00 [queued]>
+[2026-06-16T11:00:03.380+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: rte_eco2mix_grid_staging.load_to_postgres scheduled__2026-06-16T10:45:00+00:00 [queued]>
+[2026-06-16T11:00:03.381+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-16T11:00:03.609+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): load_to_postgres> on 2026-06-16 10:45:00+00:00
+[2026-06-16T11:00:03.618+0000] {standard_task_runner.py:64} INFO - Started process 221 to run task
+[2026-06-16T11:00:03.621+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'rte_eco2mix_grid_staging', 'load_to_postgres', 'scheduled__2026-06-16T10:45:00+00:00', '--job-id', '314', '--raw', '--subdir', 'DAGS_FOLDER/rte_eco2mix_pipeline_dag.py', '--cfg-path', '/tmp/tmp0fqqidsh']
+[2026-06-16T11:00:03.624+0000] {standard_task_runner.py:91} INFO - Job 314: Subtask load_to_postgres
+[2026-06-16T11:00:03.724+0000] {task_command.py:426} INFO - Running <TaskInstance: rte_eco2mix_grid_staging.load_to_postgres scheduled__2026-06-16T10:45:00+00:00 [running]> on host 65ab246b5a26
+[2026-06-16T11:00:03.864+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='rte_eco2mix_grid_staging' AIRFLOW_CTX_TASK_ID='load_to_postgres' AIRFLOW_CTX_EXECUTION_DATE='2026-06-16T10:45:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-16T10:45:00+00:00'
+[2026-06-16T11:00:03.865+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-16T11:00:03.927+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-06-16T11:00:03.928+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-16T11:00:03.943+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=rte_eco2mix_grid_staging, task_id=load_to_postgres, run_id=scheduled__2026-06-16T10:45:00+00:00, execution_date=20260616T104500, start_date=20260616T110003, end_date=20260616T110003
+[2026-06-16T11:00:03.997+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-06-16T11:00:04.028+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-16T11:00:04.030+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

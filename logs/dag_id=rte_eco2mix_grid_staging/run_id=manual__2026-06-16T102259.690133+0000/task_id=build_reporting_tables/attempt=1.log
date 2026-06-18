@@ -1,0 +1,17 @@
+[2026-06-16T10:23:03.336+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-16T10:23:03.380+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: rte_eco2mix_grid_staging.build_reporting_tables manual__2026-06-16T10:22:59.690133+00:00 [queued]>
+[2026-06-16T10:23:03.392+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: rte_eco2mix_grid_staging.build_reporting_tables manual__2026-06-16T10:22:59.690133+00:00 [queued]>
+[2026-06-16T10:23:03.393+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-16T10:23:03.559+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): build_reporting_tables> on 2026-06-16 10:22:59.690133+00:00
+[2026-06-16T10:23:03.566+0000] {standard_task_runner.py:64} INFO - Started process 190 to run task
+[2026-06-16T10:23:03.569+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'rte_eco2mix_grid_staging', 'build_reporting_tables', 'manual__2026-06-16T10:22:59.690133+00:00', '--job-id', '297', '--raw', '--subdir', 'DAGS_FOLDER/rte_eco2mix_pipeline_dag.py', '--cfg-path', '/tmp/tmpno5fi82j']
+[2026-06-16T10:23:03.571+0000] {standard_task_runner.py:91} INFO - Job 297: Subtask build_reporting_tables
+[2026-06-16T10:23:03.648+0000] {task_command.py:426} INFO - Running <TaskInstance: rte_eco2mix_grid_staging.build_reporting_tables manual__2026-06-16T10:22:59.690133+00:00 [running]> on host 65ab246b5a26
+[2026-06-16T10:23:03.769+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='rte_eco2mix_grid_staging' AIRFLOW_CTX_TASK_ID='build_reporting_tables' AIRFLOW_CTX_EXECUTION_DATE='2026-06-16T10:22:59.690133+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='manual__2026-06-16T10:22:59.690133+00:00'
+[2026-06-16T10:23:03.770+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-16T10:23:03.796+0000] {python.py:237} INFO - Done. Returned value was: None
+[2026-06-16T10:23:03.797+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-16T10:23:03.811+0000] {taskinstance.py:1206} INFO - Marking task as SUCCESS. dag_id=rte_eco2mix_grid_staging, task_id=build_reporting_tables, run_id=manual__2026-06-16T10:22:59.690133+00:00, execution_date=20260616T102259, start_date=20260616T102303, end_date=20260616T102303
+[2026-06-16T10:23:03.865+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 0
+[2026-06-16T10:23:03.887+0000] {taskinstance.py:3503} INFO - 0 downstream tasks scheduled from follow-on schedule check
+[2026-06-16T10:23:03.888+0000] {local_task_job_runner.py:222} INFO - ::endgroup::

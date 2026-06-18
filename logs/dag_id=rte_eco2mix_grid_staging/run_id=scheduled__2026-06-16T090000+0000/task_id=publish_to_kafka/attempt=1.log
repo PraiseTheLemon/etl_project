@@ -1,0 +1,55 @@
+[2026-06-16T09:29:38.872+0000] {local_task_job_runner.py:120} INFO - ::group::Pre task execution logs
+[2026-06-16T09:29:38.915+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=non-requeueable deps ti=<TaskInstance: rte_eco2mix_grid_staging.publish_to_kafka scheduled__2026-06-16T09:00:00+00:00 [queued]>
+[2026-06-16T09:29:38.925+0000] {taskinstance.py:2076} INFO - Dependencies all met for dep_context=requeueable deps ti=<TaskInstance: rte_eco2mix_grid_staging.publish_to_kafka scheduled__2026-06-16T09:00:00+00:00 [queued]>
+[2026-06-16T09:29:38.926+0000] {taskinstance.py:2306} INFO - Starting attempt 1 of 3
+[2026-06-16T09:29:38.943+0000] {taskinstance.py:2330} INFO - Executing <Task(PythonOperator): publish_to_kafka> on 2026-06-16 09:00:00+00:00
+[2026-06-16T09:29:38.949+0000] {standard_task_runner.py:64} INFO - Started process 209 to run task
+[2026-06-16T09:29:38.952+0000] {standard_task_runner.py:90} INFO - Running: ['***', 'tasks', 'run', 'rte_eco2mix_grid_staging', 'publish_to_kafka', 'scheduled__2026-06-16T09:00:00+00:00', '--job-id', '237', '--raw', '--subdir', 'DAGS_FOLDER/rte_eco2mix_pipeline_dag.py', '--cfg-path', '/tmp/tmpc8f306ar']
+[2026-06-16T09:29:38.955+0000] {standard_task_runner.py:91} INFO - Job 237: Subtask publish_to_kafka
+[2026-06-16T09:29:39.264+0000] {task_command.py:426} INFO - Running <TaskInstance: rte_eco2mix_grid_staging.publish_to_kafka scheduled__2026-06-16T09:00:00+00:00 [running]> on host df0439cc7401
+[2026-06-16T09:29:39.369+0000] {taskinstance.py:2648} INFO - Exporting env vars: AIRFLOW_CTX_DAG_OWNER='***' AIRFLOW_CTX_DAG_ID='rte_eco2mix_grid_staging' AIRFLOW_CTX_TASK_ID='publish_to_kafka' AIRFLOW_CTX_EXECUTION_DATE='2026-06-16T09:00:00+00:00' AIRFLOW_CTX_TRY_NUMBER='1' AIRFLOW_CTX_DAG_RUN_ID='scheduled__2026-06-16T09:00:00+00:00'
+[2026-06-16T09:29:39.370+0000] {taskinstance.py:430} INFO - ::endgroup::
+[2026-06-16T09:29:39.404+0000] {conn.py:380} INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+[2026-06-16T09:29:39.404+0000] {conn.py:1205} INFO - Probing node bootstrap-0 broker version
+[2026-06-16T09:29:39.405+0000] {conn.py:418} ERROR - Connect attempt to <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]> returned error 111. Disconnecting.
+[2026-06-16T09:29:39.406+0000] {conn.py:919} INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+[2026-06-16T09:29:39.454+0000] {conn.py:380} INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: connecting to localhost:9092 [('::1', 9092, 0, 0) IPv6]
+[2026-06-16T09:29:39.454+0000] {conn.py:418} ERROR - Connect attempt to <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]> returned error 111. Disconnecting.
+[2026-06-16T09:29:39.455+0000] {conn.py:919} INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv6 ('::1', 9092, 0, 0)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+[2026-06-16T09:29:39.504+0000] {conn.py:380} INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: connecting to localhost:9092 [('127.0.0.1', 9092) IPv4]
+[2026-06-16T09:29:39.504+0000] {conn.py:418} ERROR - Connect attempt to <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]> returned error 111. Disconnecting.
+[2026-06-16T09:29:39.505+0000] {conn.py:919} INFO - <BrokerConnection node_id=bootstrap-0 host=localhost:9092 <connecting> [IPv4 ('127.0.0.1', 9092)]>: Closing connection. KafkaConnectionError: 111 ECONNREFUSED
+[2026-06-16T09:29:39.505+0000] {taskinstance.py:441} INFO - ::group::Post task execution logs
+[2026-06-16T09:29:39.506+0000] {taskinstance.py:2905} ERROR - Task failed with exception
+Traceback (most recent call last):
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 465, in _execute_task
+    result = _execute_callable(context=context, **execute_callable_kwargs)
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/taskinstance.py", line 432, in _execute_callable
+    return execute_callable(context=context, **execute_callable_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/models/baseoperator.py", line 401, in wrapper
+    return func(self, *args, **kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 235, in execute
+    return_value = self.execute_callable()
+                   ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/airflow/operators/python.py", line 252, in execute_callable
+    return self.python_callable(*self.op_args, **self.op_kwargs)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/airflow/dags/rte_eco2mix_pipeline_dag.py", line 145, in publish_to_kafka
+    producer = KafkaProducer(
+               ^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/kafka/producer/kafka.py", line 381, in __init__
+    client = KafkaClient(metrics=self._metrics, metric_group_prefix='producer',
+             ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/kafka/client_async.py", line 244, in __init__
+    self.config['api_version'] = self.check_version(timeout=check_timeout)
+                                 ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/airflow/.local/lib/python3.11/site-packages/kafka/client_async.py", line 900, in check_version
+    raise Errors.NoBrokersAvailable()
+kafka.errors.NoBrokersAvailable: NoBrokersAvailable
+[2026-06-16T09:29:39.523+0000] {taskinstance.py:1206} INFO - Marking task as UP_FOR_RETRY. dag_id=rte_eco2mix_grid_staging, task_id=publish_to_kafka, run_id=scheduled__2026-06-16T09:00:00+00:00, execution_date=20260616T090000, start_date=20260616T092938, end_date=20260616T092939
+[2026-06-16T09:29:39.537+0000] {standard_task_runner.py:110} ERROR - Failed to execute job 237 for task publish_to_kafka (NoBrokersAvailable; 209)
+[2026-06-16T09:29:39.567+0000] {local_task_job_runner.py:243} INFO - Task exited with return code 1
+[2026-06-16T09:29:39.584+0000] {local_task_job_runner.py:222} INFO - ::endgroup::
